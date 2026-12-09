@@ -1,0 +1,11 @@
+{
+  "name": "opallise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Opallise — curated fashion & aesthetics marketplace (frontend).",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
